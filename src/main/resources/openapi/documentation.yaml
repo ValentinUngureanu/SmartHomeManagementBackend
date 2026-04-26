@@ -1,0 +1,30 @@
+openapi: 3.0.0
+info:
+  title: SolarSmart Home API
+  description: Backend for SolarSmart Home IoT System
+  version: 1.0.0
+paths:
+  /api/auth/login:
+    post:
+      summary: Login to the system
+      responses:
+        '200':
+          description: Successful login
+  /api/auth/register:
+    post:
+      summary: Register a new user
+      responses:
+        '201':
+          description: User created
+  /api/devices:
+    get:
+      summary: Get all IoT devices
+      responses:
+        '200':
+          description: List of devices
+  /api/solar/current:
+    get:
+      summary: Get live solar data
+      responses:
+        '200':
+          description: Current energy stats
